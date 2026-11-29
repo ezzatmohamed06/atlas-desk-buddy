@@ -1,0 +1,13 @@
+fastapi==0.165.0
+uvicorn==0.54.0
+httpx==0.29.0
+python-dotenv==1.2.4
+# serial_bridge.py only
+pyserial==3.5
+# laptop_voice.py only (laptop mic)
+sounddevice==0.5.6
+# singing detector (serial_bridge.py / singing.py): YAMNet on LiteRT
+# model: backend/models/yamnet.tflite from
+#   https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite
+numpy==2.5.5
+ai-edge-litert==2.4.1

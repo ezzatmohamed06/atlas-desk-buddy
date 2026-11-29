@@ -1,0 +1,21 @@
+# build output
+.pio/
+.vscode/
+*.bin
+
+# secrets and personal config - never commit
+include/secrets.h
+include/stations.h
+backend/.env
+
+# python
+backend/.venv/
+__pycache__/
+
+# downloaded model + local voice recordings
+backend/models/
+backend/recordings/
+backend/last_*.wav
+
+# private local character (not part of the public release)
+src/character_mascot.inc

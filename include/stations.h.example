@@ -1,0 +1,14 @@
+// Copy to include/stations.h (git-ignored) and edit.
+// Requirements: DIRECT MP3 or AAC (ADTS) stream URLs, http:// or https://.
+// Not supported: .m3u/.pls playlists, HLS (.m3u8) - e.g. the BBC's current streams.
+// Names are sent to the assistant so you can say "play SWR3"; keep them ASCII.
+// URLs below were found via radio-browser.info on 2026-11-28 and may change.
+#pragma once
+#include "radio.h"
+
+static const Station ATLAS_STATIONS[] = {
+  {"Deutschlandfunk", "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web"},
+  {"Deutschlandfunk Kultur", "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web"},
+  {"SWR3", "https://liveradio.swr.de/sw282p3/swr3/play.mp3"},
+  {"1LIVE Diggi", "http://wdr-1live-diggi.icecast.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3"},
+};
